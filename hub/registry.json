@@ -34,10 +34,10 @@
     }
   ],
   "repositories": [
-    {"repo": "meridian-ai-operations-desk", "role": "Core platform", "customer": "All customers",
+    {"repo": "meridian-ai-operations-desk", "path": "../meridian-ai-operations-desk", "role": "Core platform", "customer": "All customers",
      "url": "https://github.com/sid-meridiangrowth/meridian-ai-operations-desk", "branch": "main", "release": "core-v0.2.1",
      "note": "Generic OpsDesk code, no customer data; tested on a fictional demo customer"},
-    {"repo": "opsdesk-tenant-amp", "role": "Customer code", "customer": "Amp Fitness", "url": "https://github.com/sid-meridiangrowth/opsdesk-tenant-amp",
+    {"repo": "opsdesk-tenant-amp", "path": "../opsdesk-tenant-amp", "role": "Customer code", "customer": "Amp Fitness", "url": "https://github.com/sid-meridiangrowth/opsdesk-tenant-amp",
      "branch": "production", "release": "v1.33 (production) · v1.6 (sandbox)", "core_pin": "core-v0.2.1",
      "note": "Amp settings, plugin (Salesforce migration, firmware, repairs) and tests; core as a submodule"}
   ]
